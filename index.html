@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style/style.css?v=2.1" />
+  <link rel="stylesheet" href="style/review.css" />
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+    crossorigin="anonymous" />
+
+  <!-- Google fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap"
+    rel="stylesheet" />
+  <title>Visata - The Lost World Farm</title>
+</head>
+
+<body>
+  <!-- navbar start -->
+  <nav>
+    <div class="logo">
+      <h4>vﭐՖa†a</h4>
+    </div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="galery.html">Galery</a>
+      <div class="search-container">
+        <button class="search-btn" onclick="toggleDropdown()">🔍</button>
+        <div class="search-dropdown">
+          <button class="close-btn" onclick="toggleDropdown()">✖</button>
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="galery.html">Galery</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+  <!-- navbar end -->
+
+  <div class="hero">
+    <div class="hero-slider">
+      <div class="slide active">
+        <img src="img/foto1.jpg" alt="The Lost World Farm 1" />
+      </div>
+      <div class="slide">
+        <img src="img/foto3.jpg" alt="The Lost World Farm 2" />
+      </div>
+      <div class="slide">
+        <img src="img/foto2.jpg" alt="The Lost World Farm 3" />
+      </div>
+
+      <!-- Tombol navigasi slide -->
+      <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+      <a class="next" onclick="changeSlide(1)">&#10095;</a>
+    </div>
+    <div class="slider-dots">
+      <div class="dot active" onclick="currentSlide(1)"></div>
+      <div class="dot" onclick="currentSlide(2)"></div>
+      <div class="dot" onclick="currentSlide(3)"></div>
+    </div>
+  </div>
+
+  <!-- info bar start -->
+  <div class="info-bar">
+    <div class="info-item">
+      <i class="icon">🕒</i>
+      <div class="info-content">
+        <h3>Jam Buka</h3>
+        <p>Setiap Hari | 07.30 - 17.00</p>
+      </div>
+    </div>
+    <div class="info-item">
+      <i class="icon">🎟️</i>
+      <div class="info-content">
+        <h3>Harga Tiket</h3>
+        <p>Rp.30.000 | Perorang</p>
+      </div>
+    </div>
+    <div class="info-item">
+      <i class="icon">📍</i>
+      <div class="info-content">
+        <h3>Alamat</h3>
+        <p>Kaliurang, Sleman, Yogyakarta</p>
+      </div>
+    </div>
+  </div>
+  <!-- info bar end -->
+
+  <!-- About Start -->
+  <div>
+    <div class="container">
+      <h1 style="margin-top: 20px">E𝒏𝒋𝒐𝒚 𝒂 𝒉𝒐𝒍𝒊𝒅𝒂𝒚</h1>
+      <p style="font-size: 17px">
+        Selamat datang di The Lost World Farm, sebuah destinasi wisata yang
+        menghadirkan nuansa alam pedesaan dan kehangatan budaya lokal di
+        kawasan Kaliurang. Kami dirancang sebagai tempat yang mengajak
+        pengunjung untuk keluar dari rutinitas kota, merasakan ketenangan,
+        serta menikmati pengalaman interaktif bersama alam dan hewan.
+      </p>
+    </div>
+    <div class="row pt-5">
+      <div class="col-md-6 align-items-stretch">
+        <img
+          class="img-fluid"
+          style="
+              width: 95%;
+              height: 85%;
+              border-radius: 4px;
+              margin-left: 35px;
+            "
+          src="img/foto4.jpg"
+          alt="About Photo" />
+      </div>
+      <div class="col-md-6">
+        <h2 class="h2-responsive fw-bold text-start" style="margin-top: 28px">
+          𝐆𝐞𝐭 𝐭𝐨 𝐊𝐧𝐨𝐰 𝐔𝐬 𝐓𝐡𝐞 𝐋𝐨𝐬𝐭 𝐖𝐨𝐫𝐥𝐝 𝐅𝐚𝐫𝐦
+        </h2>
+        <p class="lh-base" style="text-align: justify; margin-right: 20px">
+          The Lost World Farm, yang terletak di kawasan indah Kaliurang,
+          menawarkan pengalaman unik bagi para pengunjung yang memadukan
+          petualangan, edukasi, dan relaksasi. Dibuat untuk memberikan
+          pelarian dari hiruk-pikuk kota, tempat ini menghadirkan pengunjung
+          lebih dekat dengan alam dan budaya lokal melalui berbagai elemen
+          yang menyenangkan, edukatif, dan mendalam.
+        </p>
+        <p class="lh-base" style="text-align: justify; margin-right: 20px">
+          Pemandangan pedesaan Eropa yang menenangkan ini sangat cocok bagi
+          Anda yang ingin menjernihkan pikiran setelah hari-hari penuh
+          aktivitas. Nuansa khas Amsterdam, Belanda, semakin terasa dengan
+          hadirnya kincir angin raksasa yang menjadi daya tarik utama bagi
+          para wisatawan. Spot ikonik ini juga sangat Instagramable,
+          menjadikannya latar sempurna untuk berswafoto. Ditambah lagi, danau
+          yang tenang di depannya memperkuat suasana Eropa ala negeri Belanda,
+          menciptakan pengalaman yang kian memikat.
+        </p>
+        <a href="about.html" class="btn btn-outline-dark px-2 pl-2">𝖱𝖾𝖺𝖽 𝗆𝗈𝗋𝖾</a>
+      </div>
+    </div>
+  </div>
+  <!-- About End -->
+
+  <!-- why choose start -->
+  <div class="section-container">
+    <h2 class="section-heading">𝘄𝗵𝘆 𝘆𝗼𝘂 𝘀𝗵𝗼𝘂𝗹𝗱 𝗰𝗵𝗼𝗼𝘀𝗲 𝘂𝘀</h2>
+    <h4 class="section-heading-p">
+      𝓜𝓮𝓶𝓫𝓮𝓻𝓲𝓴𝓪𝓷 𝓹𝓮𝓷𝓰𝓪𝓵𝓪𝓶𝓪𝓷 𝔂𝓪𝓷𝓰 𝓶𝓮𝓷𝓪𝓻𝓲𝓴 𝓾𝓷𝓽𝓾𝓴 𝓴𝓪𝓵𝓲𝓪𝓷
+    </h4>
+    <div class="card-grid">
+      <div class="card">
+        <h3>European Countryside Vibes</h3>
+        <p>
+          suasana pedesaan Eropa yang menawan, lengkap dengan kincir angin
+          raksasa dan danau yang tenang.
+        </p>
+      </div>
+      <div class="card">
+        <h3>Interactive Animal</h3>
+        <p>
+          Beri makan dan pelajari tentang berbagai hewan ternak yang ramah
+        </p>
+      </div>
+      <div class="card">
+        <h3>Instagram Spots</h3>
+        <p>
+          Tangkap foto menakjubkan di tempat-tempat ikonik di sekitar farm,
+          terutama di area kincir angin
+        </p>
+      </div>
+      <div class="card">
+        <h3>Fun for All Ages</h3>
+        <p>
+          The Lost World Farm menawarkan berbagai aktivitas yang dapat
+          dinikmati oleh semua orang
+        </p>
+      </div>
+    </div>
+  </div>
+  <!-- why choose end -->
+
+  <!-- fasilitas and maps start -->
+  <div class="container-fasilitas" style="display: flex; flex-direction: column; width: 90%; max-width: 1200px; margin: 40px auto 60px auto; padding: 40px 30px; background: #f8fafc; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); gap: 45px;">
+    
+    <!-- Bagian 1: Fasilitas Kami (Di Atas) -->
+    <div class="features" style="width: 100%; display: flex; flex-direction: column; align-items: center; gap: 20px;">
+      <div class="judul" style="text-align: center; margin-bottom: 10px;">
+        <h4 style="color: #00796B; font-size: 15px; margin-bottom: 5px;">𝒪𝓊𝓇 𝒻𝒶𝒸𝒾𝓁𝒾𝓉𝒾𝑒𝓈</h4>
+        <h2 style="font-size: 28px; font-weight: bold; color: #1e293b; margin: 0;">Fasilitas Kami</h2>
+      </div>
+      <div class="feature-list" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 15px; width: 100%;">
+        <div class="feature-item">
+          <img
+            src="https://img.icons8.com/ios-filled/50/00796B/toilet.png"
+            alt="Toilet" />
+          <span>Toilet</span>
+        </div>
+        <div class="feature-item">
+          <img
+            src="https://img.icons8.com/ios-filled/50/00796B/trash.png"
+            alt="Trash Bin" />
+          <span>Trash Bin</span>
+        </div>
+        <div class="feature-item">
+          <img src="img/foodtruck.webp" alt="Food Truck" />
+          <span>Food Truck</span>
+        </div>
+        <div class="feature-item">
+          <img src="img/iconduduk.jpeg" alt="Seating Area" />
+          <span>Seating Area</span>
+        </div>
+        <div class="feature-item">
+          <img src="img/iconspotfoto.jpg" alt="Spot Foto" />
+          <span>Spot Foto</span>
+        </div>
+        <div class="feature-item">
+          <img src="img/iconparkir.avif" alt="Area Parkir" />
+          <span>Parking Area</span>
+        </div>
+        <div class="feature-item">
+          <img src="img/feedanimals.webp" alt="Feeding Animals" />
+          <span>Feed Animals</span>
+        </div>
+        <div class="feature-item">
+          <img src="img/iconinfocenter.jpg" alt="Info Center" />
+          <span>Info Center</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bagian 2: Peta Lokasi (Berada di Bawah Fasilitas dengan Jarak Nyaman) -->
+    <div class="map-section" style="width: 100%; margin-top: 15px;">
+      <div style="text-align: center; margin-bottom: 20px;">
+        <h4 style="color: #00796B; font-size: 15px; margin-bottom: 5px;">📍 𝐿𝑜𝓀𝒶𝓈𝒾 𝒲𝒾𝓈𝒶𝓉𝒶</h4>
+        <h3 style="font-size: 24px; font-weight: bold; color: #1e293b; margin: 0;">Peta Lokasi The Lost World Farm</h3>
+      </div>
+      <div class="map-container" style="width: 100%; height: 420px; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3954.7356139610442!2d110.44684407588414!3d-7.603724275155734!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7a670014f6496b%3A0x1fc9e38f039d38bd!2sThe%20Lost%20World%20Farm!5e0!3m2!1sid!2sid!4v1734363053383!5m2!1sid!2sid"
+          width="100%"
+          height="100%"
+          style="border: 0; width: 100%; height: 100%;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+  <!-- fasilitas and maps end -->
+
+  <!-- Testimonial Slider Section -->
+  <div class="section-container sliderr-container" style="max-width: 70%; margin-top: 50px; background: #00796B;">
+    <h2 class="section-heading" style="color: white;">Apa kata mereka</h2>
+    <button class="prev-btn">&#10094;</button>
+    <div class="sliderr-wraper">
+      <div class="sliderr card-grid" id="ulasanGrid">
+        <div class="slider card">
+          <p>"Fasilitas lengkap, pelayanannya ramah, dan spot fotonya luar biasa!"</p>
+          <h3>- Ahmad</h3>
+          <span>⭐⭐⭐⭐⭐</span>
+        </div>
+        <div class="slider card">
+          <p>"Tempatnya sangat indah, udaranya segar, cocok untuk bersantai bersama keluarga."</p>
+          <h3>- Cahya</h3>
+          <span>⭐⭐⭐⭐⭐</span>
+        </div>
+        <div class="slider card">
+          <p>"Tempatnya bersih dan tertata rapi, sangat nyaman untuk liburan singkat."</p>
+          <h3>- Dila</h3>
+          <span>⭐⭐⭐⭐</span>
+        </div>
+        <div class="slider card">
+          <p>"Harga tiket terjangkau, suasana tenang, sangat direkomendasikan untuk relaksasi."</p>
+          <h3>- Candra</h3>
+          <span>⭐⭐⭐⭐⭐</span>
+        </div>
+      </div>
+    </div>
+    <button class="next-btn">&#10095;</button>
+  </div>
+
+  <div class="row pt-5">
+    <div class="col-md-6">
+      <div class="container ms-5">
+        <h2 class="h2-responsive fw-bold text-start" style="margin-top: 28px">
+          #Tim 𝐓𝐡𝐞 𝐋𝐨𝐬𝐭 𝐖𝐨𝐫𝐥𝐝 𝐅𝐚𝐫𝐦.
+        </h2>
+        <p class="lh-base" style="text-align: justify;">
+          Kami, The Lost World Farm, berkomitmen untuk memberikan pengalaman wisata yang tak terlupakan. Dengan layanan ramah dan responsif, kami siap membantu kamu menikmati keindahan alam dan petualangan seru di setiap sudut tempat ini. Seluruh tim kami bekerja sepenuh hati untuk memastikan kunjunganmu penuh kesan dan memberikan momen berharga yang akan selalu dikenang.
+        </p>
+        <a href="contact.html" class="btn btn-outline-dark px-2 pl-2" style="background-color: #00796B; color: white;">Hubungi kami</a>
+      </div>
+    </div>
+    <div class="col-md-6">
+      <div class="contact-form-kontak">
+        <h2 class="h2-responsive fw-bold text-start" style="margin-top: 28px">
+          Beri ulasan
+        </h2>
+        <form id="reviewForm" onsubmit="handleReviewSubmit(event)">
+          <input type="text" id="reviewName" placeholder="Nama" name="nama" required />
+          <input type="email" id="reviewEmail" placeholder="Email" name="email" required />
+          <fieldset class="rating">
+            <input type="radio" id="star5" name="rate" value="5" checked /><label class="full" for="star5" title="Awesome - 5 stars"></label>
+            <input type="radio" id="star4" name="rate" value="4" /><label class="full" for="star4" title="Pretty good - 4 stars"></label>
+            <input type="radio" id="star3" name="rate" value="3" /><label class="full" for="star3" title="Meh - 3 stars"></label>
+            <input type="radio" id="star2" name="rate" value="2" /><label class="full" for="star2" title="Kinda bad - 2 stars"></label>
+            <input type="radio" id="star1" name="rate" value="1" /><label class="full" for="star1" title="Sucks big time - 1 star"></label>
+          </fieldset>
+          <textarea id="reviewText" placeholder="Ulasan" name="ulasan" required></textarea>
+          <button type="submit" class="btn btn-outline-dark px-2 pl-2" style="background-color: #00796B; color: white;">Kirim</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- footer -->
+  <footer>
+    <div class="footer-1">
+      <div class="footer-column">
+        <div class="footer-logo">vﭐՖa†a</div>
+        <p>
+          The Lost World Farm menghadirkan nuansa alam pedesaan Eropa yang menawan di lereng Gunung Merapi, Kaliurang.
+        </p>
+        <div class="footer-icons">
+          <a href="#">&#9673;</a>
+          <a href="#">&#9675;</a>
+          <a href="#">&#9679;</a>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Our Store</h3>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="galery.html">Galery</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Get In Touch</h3>
+        <p>Jl.Petung, Kepuharjo, Kec. Cangkringan</p>
+        <p>0813-9233-9740</p>
+        <p>@thelostworldfarm</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      Copyright &copy; 2024 Visata | Powered by Visata
+    </div>
+  </footer>
+  <!-- footer -->
+
+  <script>
+    // Toggle search box and dropdown
+    function toggleDropdown() {
+      const container = document.querySelector(".search-container");
+      container.classList.toggle("active");
+    }
+
+    // Close dropdown jika klik di luar area
+    window.onclick = function(event) {
+      if (
+        !event.target.matches(".search-btn") &&
+        !event.target.matches(".close-btn")
+      ) {
+        const container = document.querySelector(".search-container");
+        if (container && container.classList.contains("active")) {
+          container.classList.remove("active");
+        }
+      }
+    };
+
+    // Hero slider functionality
+    let slideIndex = 1;
+    showSlides(slideIndex);
+
+    function currentSlide(n) {
+      showSlides((slideIndex = n));
+    }
+
+    function changeSlide(n) {
+      showSlides((slideIndex += n));
+    }
+
+    function showSlides(n) {
+      const slides = document.getElementsByClassName("slide");
+      const dots = document.getElementsByClassName("dot");
+
+      if (slides.length === 0) return;
+
+      for (let i = 0; i < slides.length; i++) {
+        slides[i].style.opacity = "0";
+        if (dots[i]) dots[i].classList.remove("active");
+      }
+
+      if (n > slides.length) slideIndex = 1;
+      if (n < 1) slideIndex = slides.length;
+
+      slides[slideIndex - 1].style.opacity = "1";
+      if (dots[slideIndex - 1]) dots[slideIndex - 1].classList.add("active");
+    }
+
+    // Auto slide hero
+    setInterval(() => {
+      changeSlide(1);
+    }, 5000);
+
+    // Review Slider
+    const slider = document.querySelector('.sliderr');
+    const prevBtn = document.querySelector('.prev-btn');
+    const nextBtn = document.querySelector('.next-btn');
+
+    let currentIndex = 0;
+    const slidesPerPage = 3;
+
+    function getSlidesCount() {
+      return document.querySelectorAll('.slider').length;
+    }
+
+    function updateSliderPosition() {
+      const totalSlides = Math.ceil(getSlidesCount() / slidesPerPage);
+      slider.style.transform = `translateX(-${currentIndex * 100}%)`;
+    }
+
+    if (prevBtn && nextBtn) {
+      prevBtn.addEventListener('click', () => {
+        const totalSlides = Math.ceil(getSlidesCount() / slidesPerPage);
+        currentIndex = (currentIndex === 0) ? totalSlides - 1 : currentIndex - 1;
+        updateSliderPosition();
+      });
+
+      nextBtn.addEventListener('click', () => {
+        const totalSlides = Math.ceil(getSlidesCount() / slidesPerPage);
+        currentIndex = (currentIndex === totalSlides - 1) ? 0 : currentIndex + 1;
+        updateSliderPosition();
+      });
+    }
+
+    // Handle Review Form Submission locally
+    function handleReviewSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('reviewName').value;
+      const email = document.getElementById('reviewEmail').value;
+      const rateEl = document.querySelector('input[name="rate"]:checked');
+      const rate = rateEl ? parseInt(rateEl.value) : 5;
+      const text = document.getElementById('reviewText').value;
+
+      const stars = '⭐'.repeat(rate);
+
+      // Create new review card
+      const newCard = document.createElement('div');
+      newCard.className = 'slider card';
+      newCard.innerHTML = `<p>"${escapeHtml(text)}"</p><h3>- ${escapeHtml(name)}</h3><span>${stars}</span>`;
+
+      const grid = document.getElementById('ulasanGrid');
+      grid.prepend(newCard);
+
+      // Save to localStorage
+      try {
+        const existing = JSON.parse(localStorage.getItem('visata_reviews') || '[]');
+        existing.unshift({ name, text, rate });
+        localStorage.setItem('visata_reviews', JSON.stringify(existing));
+      } catch (err) {}
+
+      alert('Terima kasih! Ulasan Anda berhasil dikirim.');
+      document.getElementById('reviewForm').reset();
+    }
+
+    function escapeHtml(string) {
+      const div = document.createElement('div');
+      div.innerText = string;
+      return div.innerHTML;
+    }
+
+    // Load any saved reviews from localStorage on load
+    window.addEventListener('DOMContentLoaded', () => {
+      try {
+        const existing = JSON.parse(localStorage.getItem('visata_reviews') || '[]');
+        const grid = document.getElementById('ulasanGrid');
+        existing.forEach(item => {
+          const card = document.createElement('div');
+          card.className = 'slider card';
+          card.innerHTML = `<p>"${escapeHtml(item.text)}"</p><h3>- ${escapeHtml(item.name)}</h3><span>${'⭐'.repeat(item.rate || 5)}</span>`;
+          grid.prepend(card);
+        });
+      } catch (err) {}
+    });
+  </script>
+</body>
+
+</html>
